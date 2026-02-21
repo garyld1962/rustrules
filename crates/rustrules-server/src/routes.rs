@@ -6,7 +6,6 @@ use axum::{
 };
 use rustrules_core::{self, MathOperator, StringOperator, Operator, Value, RuleInput as CoreRuleInput, rule_source_from_input, process_rules};
 use crate::models::*;
-use std::collections::HashMap;
 
 pub async fn status() -> impl IntoResponse {
     Json(StatusResponse {
