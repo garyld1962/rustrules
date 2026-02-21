@@ -36,11 +36,7 @@ fn evaluate_expression_list(expressions: &[Box<dyn Expression>], data: &JsonValu
     // use its identity value as the seed.
     let mut accumulator = if ConjunctionPlaceholder::is_conjunction_placeholder(first.as_ref()) {
         let debug = format!("{:?}", first);
-        if debug.contains("And") {
-            true
-        } else {
-            false
-        }
+        debug.contains("And")
     } else {
         first.evaluate(data)?
     };

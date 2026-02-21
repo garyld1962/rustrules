@@ -1,4 +1,5 @@
-// /home/gary/repos/rustrules/crates/rustrules-core/src/operator.rs
+#![allow(clippy::should_implement_trait)]
+
 use crate::error::{Result, RustrulesError};
 use std::fmt;
 

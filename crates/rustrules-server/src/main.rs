@@ -7,7 +7,6 @@ use axum::{
     routing::{get, post},
 };
 use tokio::signal;
-use tracing_subscriber;
 
 #[tokio::main]
 async fn main() {

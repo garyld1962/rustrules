@@ -66,7 +66,7 @@ fn test_file_rule() {
     let mut f = std::fs::File::create(&file_path).unwrap();
     write!(
         f,
-        r#'{{"is-country-canada": "country IsEqualTo 'CANADA'", "is-country-USA": "country IsEqualTo 'USA'"}}'#
+        r##"{{"is-country-canada": "country IsEqualTo 'CANADA'", "is-country-USA": "country IsEqualTo 'USA'"}}"##
     ).unwrap();
 
     let source = RuleSource::File {

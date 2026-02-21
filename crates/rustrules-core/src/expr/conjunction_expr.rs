@@ -19,7 +19,7 @@ impl ConjunctionExpression {
         }
     }
 
-    pub fn add(mut self, expr: Box<dyn Expression>) -> Self {
+    pub fn with(mut self, expr: Box<dyn Expression>) -> Self {
         self.expressions.push(expr);
         self
     }
@@ -64,32 +64,32 @@ mod tests {
     #[test]
     fn test_and_both_true() {
         let expr = ConjunctionExpression::new(Conjunction::And)
-            .add(Box::new(BooleanExpression(true)))
-            .add(Box::new(BooleanExpression(true)));
+            .with(Box::new(BooleanExpression(true)))
+            .with(Box::new(BooleanExpression(true)));
         assert!(expr.evaluate(&json!({})).unwrap());
     }
 
     #[test]
     fn test_and_one_false() {
         let expr = ConjunctionExpression::new(Conjunction::And)
-            .add(Box::new(BooleanExpression(true)))
-            .add(Box::new(BooleanExpression(false)));
+            .with(Box::new(BooleanExpression(true)))
+            .with(Box::new(BooleanExpression(false)));
         assert!(!expr.evaluate(&json!({})).unwrap());
     }
 
     #[test]
     fn test_or_one_true() {
         let expr = ConjunctionExpression::new(Conjunction::Or)
-            .add(Box::new(BooleanExpression(false)))
-            .add(Box::new(BooleanExpression(true)));
+            .with(Box::new(BooleanExpression(false)))
+            .with(Box::new(BooleanExpression(true)));
         assert!(expr.evaluate(&json!({})).unwrap());
     }
 
     #[test]
     fn test_or_both_false() {
         let expr = ConjunctionExpression::new(Conjunction::Or)
-            .add(Box::new(BooleanExpression(false)))
-            .add(Box::new(BooleanExpression(false)));
+            .with(Box::new(BooleanExpression(false)))
+            .with(Box::new(BooleanExpression(false)));
         assert!(!expr.evaluate(&json!({})).unwrap());
     }
 

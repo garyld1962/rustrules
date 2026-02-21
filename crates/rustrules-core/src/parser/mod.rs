@@ -27,7 +27,7 @@ pub fn parse_dsl(input: &str, data: &serde_json::Value) -> Result<Vec<Box<dyn Ex
         if Conjunction::is_conjunction(word) {
             // Flush any pending rule text
             if !pending_text.is_empty() {
-                let stmt = create_rule_stmt(&pending_text.trim(), &last_stmt);
+                let stmt = create_rule_stmt(pending_text.trim(), &last_stmt);
                 let expr = stmt.to_expression(data)?;
                 expressions.push(expr);
                 last_stmt = Some(stmt);
@@ -46,7 +46,7 @@ pub fn parse_dsl(input: &str, data: &serde_json::Value) -> Result<Vec<Box<dyn Ex
 
     // Flush remaining text
     if !pending_text.is_empty() {
-        let stmt = create_rule_stmt(&pending_text.trim(), &last_stmt);
+        let stmt = create_rule_stmt(pending_text.trim(), &last_stmt);
         let expr = stmt.to_expression(data)?;
         expressions.push(expr);
     }
