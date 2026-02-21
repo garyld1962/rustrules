@@ -1,10 +1,9 @@
 // /home/gary/repos/rustrules/crates/rustrules-core/src/eval.rs
-use crate::error::{Result, RustrulesError};
-use crate::expr::{Expression, BooleanExpression, ConjunctionExpression};
+use crate::error::Result;
+use crate::expr::Expression;
 use crate::operator::Conjunction;
 use crate::parser::{self, ConjunctionPlaceholder};
 use serde_json::Value as JsonValue;
-use std::any::Any;
 
 /// Evaluate a DSL rule string against JSON data using simple space-based parsing.
 pub fn dsl_evaluate(rule: &str, data: &JsonValue) -> Result<bool> {

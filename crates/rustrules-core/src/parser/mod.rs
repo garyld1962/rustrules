@@ -1,8 +1,8 @@
 // /home/gary/repos/rustrules/crates/rustrules-core/src/parser/mod.rs
 pub mod tokens;
 
-use crate::error::{Result, RustrulesError};
-use crate::expr::{Expression, RuleExpression, ConjunctionExpression, BooleanExpression};
+use crate::error::Result;
+use crate::expr::{Expression, RuleExpression};
 use crate::operator::{Operator, Selector, Conjunction};
 use crate::value::Value;
 use tokens::{encode_string, decode_space, split_with_space, split_into_lines};
@@ -139,7 +139,7 @@ pub struct RuleStatement {
 }
 
 impl RuleStatement {
-    pub fn to_expression(&self, data: &serde_json::Value) -> Result<Box<dyn Expression>> {
+    pub fn to_expression(&self, _data: &serde_json::Value) -> Result<Box<dyn Expression>> {
         let selector = Selector::from_str(&self.selector).unwrap_or(Selector::This);
         let operator = Operator::from_str(&self.operator)?;
 

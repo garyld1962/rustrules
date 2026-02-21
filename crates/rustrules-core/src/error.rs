@@ -1,5 +1,4 @@
 // /home/gary/repos/rustrules/crates/rustrules-core/src/error.rs
-use std::fmt;
 
 /// All errors that can occur in the rustrules engine.
 #[derive(Debug, thiserror::Error)]
