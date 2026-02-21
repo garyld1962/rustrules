@@ -1,0 +1,16 @@
+[package]
+name = "rustrules-core"
+version = "0.1.0"
+edition = "2021"
+description = "A business rules engine with a custom DSL for evaluating rules against JSON data"
+
+[dependencies]
+nom = "7"
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+thiserror = "2"
+regex = "1"
+tracing = "0.1"
+
+[dev-dependencies]
+pretty_assertions = "1"

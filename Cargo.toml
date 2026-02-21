@@ -1,0 +1,6 @@
+[workspace]
+resolver = "2"
+members = [
+    "crates/rustrules-core",
+    "crates/rustrules-server",
+]
