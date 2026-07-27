@@ -1,6 +1,8 @@
 # rustrules
 
-A business rules engine that evaluates a custom DSL against JSON data. Rust port of [gorules](https://github.com/garyld1962/gorules).
+[![CI](https://github.com/garyld1962/rustrules/actions/workflows/ci.yml/badge.svg)](https://github.com/garyld1962/rustrules/actions/workflows/ci.yml)
+
+A business rules engine that evaluates a custom DSL against JSON data — a clean-room Rust regeneration of [gorules](https://github.com/garyld1962/gorules) (2016), and the **"after" half of a regenerate-don't-patch case study**. The Go original was audited by four AI specialists ([37 findings](https://github.com/garyld1962/gorules/blob/master/docs/code-reviews/2026-02-20-full-review.md)), its test suite rehabilitated 29→124 to pin down actual behavior, and then this crate was generated fresh from that specification: **12+ audited bugs fixed, 15 operators added, 121 tests** (`cargo test --workspace`).
 
 ## DSL Syntax
 

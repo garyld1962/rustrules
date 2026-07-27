@@ -1,4 +1,4 @@
-// /home/gary/repos/rustrules/crates/rustrules-core/src/expr/conjunction_expr.rs
+// crates/rustrules-core/src/expr/conjunction_expr.rs
 use super::Expression;
 use crate::error::Result;
 use crate::operator::Conjunction;

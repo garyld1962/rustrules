@@ -1,4 +1,4 @@
-// /home/gary/repos/rustrules/crates/rustrules-core/src/error.rs
+// crates/rustrules-core/src/error.rs
 
 /// All errors that can occur in the rustrules engine.
 #[derive(Debug, thiserror::Error)]

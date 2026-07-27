@@ -1,4 +1,4 @@
-// /home/gary/repos/rustrules/crates/rustrules-server/src/main.rs
+// crates/rustrules-server/src/main.rs
 mod models;
 mod routes;
 

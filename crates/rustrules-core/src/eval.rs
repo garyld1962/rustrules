@@ -1,4 +1,4 @@
-// /home/gary/repos/rustrules/crates/rustrules-core/src/eval.rs
+// crates/rustrules-core/src/eval.rs
 use crate::error::Result;
 use crate::expr::Expression;
 use crate::operator::Conjunction;

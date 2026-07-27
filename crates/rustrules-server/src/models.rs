@@ -1,4 +1,4 @@
-// /home/gary/repos/rustrules/crates/rustrules-server/src/models.rs
+// crates/rustrules-server/src/models.rs
 use serde::{Deserialize, Serialize};
 use std::collections::HashMap;
 

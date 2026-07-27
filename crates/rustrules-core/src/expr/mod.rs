@@ -1,4 +1,4 @@
-// /home/gary/repos/rustrules/crates/rustrules-core/src/expr/mod.rs
+// crates/rustrules-core/src/expr/mod.rs
 pub mod rule_expr;
 pub mod conjunction_expr;
 pub mod boolean_expr;

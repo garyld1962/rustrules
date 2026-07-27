@@ -1,4 +1,4 @@
-// /home/gary/repos/rustrules/crates/rustrules-core/src/rule.rs
+// crates/rustrules-core/src/rule.rs
 use crate::error::{Result, RustrulesError};
 use crate::eval;
 use serde_json::Value as JsonValue;

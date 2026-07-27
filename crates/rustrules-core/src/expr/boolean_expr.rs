@@ -1,4 +1,4 @@
-// /home/gary/repos/rustrules/crates/rustrules-core/src/expr/boolean_expr.rs
+// crates/rustrules-core/src/expr/boolean_expr.rs
 use super::Expression;
 use crate::error::Result;
 use serde_json::Value as JsonValue;

@@ -1,4 +1,4 @@
-// /home/gary/repos/rustrules/crates/rustrules-core/src/parser/mod.rs
+// crates/rustrules-core/src/parser/mod.rs
 pub mod tokens;
 
 use crate::error::Result;

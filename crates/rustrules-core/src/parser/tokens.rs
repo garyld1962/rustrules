@@ -1,4 +1,4 @@
-// /home/gary/repos/rustrules/crates/rustrules-core/src/parser/tokens.rs
+// crates/rustrules-core/src/parser/tokens.rs
 
 /// Encode spaces within quoted strings and pipe expressions so they
 /// survive space-based splitting. Uses `!+!` as the space placeholder

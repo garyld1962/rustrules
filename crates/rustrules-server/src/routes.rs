@@ -1,4 +1,4 @@
-// /home/gary/repos/rustrules/crates/rustrules-server/src/routes.rs
+// crates/rustrules-server/src/routes.rs
 use axum::{
     extract::Json,
     http::StatusCode,

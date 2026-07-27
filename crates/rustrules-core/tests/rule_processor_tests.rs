@@ -1,4 +1,4 @@
-// /home/gary/repos/rustrules/tests/rule_processor_tests.rs
+// tests/rule_processor_tests.rs
 use rustrules_core::{process_rules, RuleSource, RuleResult};
 use serde_json::json;
 use std::collections::HashMap;

@@ -1,4 +1,4 @@
-// /home/gary/repos/rustrules/tests/evaluator_tests.rs
+// tests/evaluator_tests.rs
 use rustrules_core::{dsl_evaluate, evaluate_rules};
 use serde_json::json;
 

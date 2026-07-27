@@ -1,4 +1,4 @@
-// /home/gary/repos/rustrules/crates/rustrules-core/src/value.rs
+// crates/rustrules-core/src/value.rs
 use crate::error::Result;
 use crate::operator::{MathOperator, StringOperator};
 use serde_json::Value as JsonValue;
